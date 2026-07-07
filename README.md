@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,postgres,docker,redis,git,linux,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=go,python,html,css,js,postgres,docker,redis,git,linux,vscode,postman" />
 </p>
 
 ## 📊 GitHub Stats
