@@ -16,14 +16,6 @@
   <img src="https://skillicons.dev/icons?i=go,postgres,docker,redis,git,linux,vscode,postman" />
 </p>
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| Hadaf | Educational platform backend | Go, PostgreSQL |
-| Ani-Go | CLI for anime | Go |
-| Portfolio | Personal portfolio website | Astro, Go |
-
 ## 📊 GitHub Stats
 
 ![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=itsmrasulzoda&show_icons=true&theme=tokyonight)
