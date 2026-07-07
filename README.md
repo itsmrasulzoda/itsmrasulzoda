@@ -26,11 +26,9 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=itsmrasulzoda&show_icons=true&theme=tokyonight)
+![Stats]([https://github-readme-stats.vercel.app/api?username=itsmrasulzoda&show_icons=true&theme=tokyonight](https://github-readme-stats-sigma-five.vercel.app/api?username=itsmrasulzoda&show_icons=true&theme=tokyonight))
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmrasulzoda&layout=compact&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com?user=itsmrasulzoda&theme=tokyonight)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=itsmrasulzoda&layout=compact&theme=tokyonight)
 
 ## 📫 Contact
 
