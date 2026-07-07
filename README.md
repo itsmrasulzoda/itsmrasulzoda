@@ -1,6 +1,6 @@
-# Hi there 👋, I'm Muhammadmahdi Rasulzoda
+# Hi there 👋, I'm Rasulzoda Muhammadmahdi
 
-🚀 Junior Backend Developer (Go)
+🚀 Backend Developer (Go)
 
 ## 👨‍💻 About Me
 
