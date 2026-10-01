@@ -1,10 +1,10 @@
 # Hi there 👋, I'm Rasulzoda Muhammadmahdi
 
-🚀 Backend Developer (Go)
+🚀 Backend Developer
 
 ## 👨‍💻 About Me
 
-- 💻 Backend Developer focused on Go
+- 💻 Backend Developer
 - 🌱 Learning Microservices, gRPC, Kubernetes
 - 🐳 Working with Docker, PostgreSQL and Redis
 - 🎯 Looking for a Backend Internship
