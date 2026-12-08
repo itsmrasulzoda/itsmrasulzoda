@@ -4,10 +4,8 @@
 
 ## 👨‍💻 About Me
 
-- 💻 Backend Developer
 - 🌱 Learning Microservices, gRPC, Kubernetes
 - 🐳 Working with Docker, PostgreSQL and Redis
-- 🎯 Looking for a Backend Internship
 - 📍 Tajikistan
 
 ## 🛠️ Tech Stack
